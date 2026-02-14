@@ -200,7 +200,7 @@ const calculate = async () => {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  overflow: hidden;
+  overflow: scroll;
 }
 
 .previous-op {
